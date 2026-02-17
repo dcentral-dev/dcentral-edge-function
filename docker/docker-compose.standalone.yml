@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  dcentral-edge-function:
+    build: ..
+    image: dcentral-edge-function:latest
+    container_name: dcentral-edge-function-standalone
+    ports:
+      - "8080:8080"
+    environment:
+      - LOG_LEVEL=info
+    # Add lab-specific configuration
